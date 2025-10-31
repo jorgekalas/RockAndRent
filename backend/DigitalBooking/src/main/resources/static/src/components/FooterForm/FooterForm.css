@@ -1,0 +1,66 @@
+.footer-form-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-form {
+    margin-left: 2rem;
+    margin-right: 2rem;
+    max-width: 40rem;
+	display: flex;
+	flex-direction: row;
+    justify-content: center; 
+}
+
+.footer-form-label{
+    align-self: center;
+    text-align: center;
+    width: 15rem;
+    margin-right: 1rem;
+}
+
+.footer-form-control {
+    display: flex;
+    flex-direction: row;
+    font-size: 0.8rem;
+    margin-right: 2rem;
+}
+
+.footer-form-textarea{
+    font-size: 0.8rem !important;
+    height: 4rem;
+}
+
+
+.footer-form-button {
+	width: auto;
+    align-self: center;
+    place-items:center;
+	background-color: var(--gray) !important;
+	color: #fff;
+	border: none !important;;
+	border-radius: 15px;
+	cursor: pointer;
+}
+
+.footer-form-button:hover {
+	background-color: var(--orange) !important;;
+}
+
+.envelope{
+    color: var(--orange)
+}
+
+@media (max-width: 1000px){
+    .footer-form{
+        max-width: 30rem;
+    }
+}
+
+@media (max-width: 768px){
+    .footer-form-container{
+        display: none;
+    }
+}

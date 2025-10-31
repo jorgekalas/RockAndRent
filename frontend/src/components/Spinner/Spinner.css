@@ -1,0 +1,21 @@
+.spinner {
+	animation: rotate 2s linear infinite;
+	width: 90px;
+	height: 90px;
+	margin-top: 25vh;
+	border-radius: 50%;
+	margin-bottom: 100rem;
+}
+
+.spinner-container{
+	height: auto;
+}
+
+@keyframes rotate {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}

@@ -1,0 +1,31 @@
+.instrument-card-container a {
+	text-decoration: none;
+	color: inherit;
+}
+
+.instrument-card {
+	width: 20rem !important;
+	height: 25rem !important;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding: 2rem;
+	overflow: hidden;
+	text-align: center;
+	margin: 1rem;
+    box-shadow: 0 2px 4px #FFF ;
+    transition: transform 0.3s ease;
+}
+
+.instrument-card:hover {
+    box-shadow: 0 4px 8px #f0572d;
+    transform: translateY(-4px);
+	color: var(--dark)
+}
+
+.card-image {
+	width: 15rem;
+	height: 15rem;
+	overflow: hidden;
+}

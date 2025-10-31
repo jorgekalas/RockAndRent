@@ -1,0 +1,38 @@
+.admin-options-container{
+    /* margin-top: 2rem; */
+    width: 90vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 25%;
+}
+
+.admin-buscar-button{
+    display: flex;
+    align-items: center;
+    width: 40vw;
+}
+
+
+.admin-agregar-button{
+    width: 12vw;
+    height: 3rem;
+    position: fixed;
+    top: 25%;
+    left: 75%;
+    background-color: var(--orange);
+    border: none
+}
+
+.admin-agregar-button:hover{
+    background-color: var(--orange);
+    border: none;
+    opacity: 0.8;
+}
+
+.admin-formularios{
+    display: flex;
+    margin-top: 4rem;
+    justify-content: center;
+}

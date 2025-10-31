@@ -1,0 +1,55 @@
+.form-add-product-container {
+	display: flex;
+	padding: 2rem;
+	border: solid 1px var(--gray);
+	margin-bottom: 5rem;
+}
+
+.form-add-product {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	place-items: center;
+}
+
+.form-add-product .input {
+	width: 20rem;
+}
+
+.button-agregar {
+	background: var(--orange) !important;
+	color: #fff !important;
+	border: 1px solid var(--orange) !important;
+	font-weight: 600 !important;
+	width: 12rem;
+	height: 2.75rem;
+}
+
+.button-agregar:hover, .btn-cerrar:hover {
+	opacity: 0.8;
+}
+
+.btn-cerrar{
+	background: var(--gray) !important;
+	color: #fff !important;
+	border: none !important;
+	margin-top: 1rem;
+}
+
+.divError {
+	color: var(--orange);
+	font-size: 1rem;
+	text-align: center;
+	font-weight: bold;
+}
+
+.cerrar-form{
+	display:none;
+}
+
+@media (max-width: 414px) {
+	.form-add-product .input {
+		width: 100%;
+	}
+}

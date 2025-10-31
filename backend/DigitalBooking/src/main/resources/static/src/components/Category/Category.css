@@ -1,0 +1,34 @@
+.categories-container {
+	display: flex;
+	flex-direction: column;
+	place-items: center;
+	max-width: 75vw;
+	align-self: center;
+	padding: 2rem;
+}
+
+.categories-container h3 {
+	align-self: flex-start;
+	text-align: center;
+}
+
+.categories-cards {
+	display: flex;
+	width: 70vw;
+	justify-content: space-evenly;
+	flex-wrap: wrap;
+}
+
+.card-category {
+	width: 18rem;
+	background-color: var(--gray) !important;
+	color: var(--light) !important;
+	cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.card-category:hover {
+    transform: translateY(-4px);
+	background-color: var(--orange) !important;
+	color: var(--dark) !important;
+}

@@ -1,0 +1,29 @@
+/* .table-container {
+	padding: 2rem;
+	text-align: center;
+}
+
+.button-editar {
+	background-color: var(--orange) !important;
+	color: #fff !important;
+	border: none;
+}
+
+.button-editar:hover,
+.button-editar:active,
+.button-eliminar:hover,
+.button-eliminar:active {
+	background-color: var(--dark) !important;
+	color: var(--orange) !important;
+	opacity: 0.8;
+}
+
+.button-eliminar {
+	background-color: var(--orange) !important;
+	color: var(--dark) !important;
+	border: none;
+}
+
+.hovered-row {
+	background-color: rgba(240, 87, 45, 0.2)
+  } */

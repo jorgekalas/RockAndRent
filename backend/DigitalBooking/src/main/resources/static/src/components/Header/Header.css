@@ -1,0 +1,157 @@
+header{
+	width: 100vw;
+
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	align-items: center;
+	padding: 25px 100px;
+	border: 1px solid #000;
+	background-color: var(--light);
+}
+
+.logo a {
+	display: flex;
+}
+
+.logo img {
+	width: 140px;
+	height: 120px;
+}
+
+.logo img:hover {
+	animation: transition 3s 1;
+}
+
+.logo a {
+	text-decoration: none;
+	color: var(--dark);
+}
+
+.logo a p:hover {
+	color: var(--orange);
+}
+
+.logo p {
+	font-style: italic;
+	font-weight: 600;
+	align-self: flex-end;
+	color: var(--gray);
+}
+
+.buttons {
+	display: flex;
+}
+
+.button-crear-cuenta,
+.button-iniciar-sesion {
+	background: #fff !important;
+	color: var(--orange) !important;
+	border: 1px solid var(--orange) !important;
+	font-weight: 600 !important;
+	width: 15rem;
+	height: 2.75rem;
+}
+
+.button-agregar-producto {
+	background: var(--orange) !important;
+	color: #fff !important;
+	border: 1px solid var(--orange) !important;
+	font-weight: 600 !important;
+	width: 15rem;
+	height: 2.75rem;
+}
+
+.button-crear-cuenta,
+.button-iniciar-sesion {
+	margin-right: 10px;
+}
+
+.button-crear-cuenta:hover,
+.button-iniciar-sesion:hover {
+	opacity: 0.8;
+	background: var(--orange) !important;
+	color: #fff !important;
+}
+
+.button-agregar-producto:hover {
+	opacity: 0.8;
+}
+
+.dropdown {
+	display: none;
+}
+
+@media (max-width: 1000px) {
+	.logo a {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.logo p {
+		font-size: 0.7rem;
+	}
+
+	.logo img {
+		width: 120px;
+		height: 100px;
+	}
+
+	.logo p .buttons {
+		flex-direction: column;
+		padding: 50px;
+	}
+
+	.button-crear-cuenta,
+	.button-iniciar-sesion,
+	.button-agregar-producto {
+		margin-bottom: 10px;
+		width: 10rem;
+	}
+
+	.button-crear-cuenta,
+	.button-iniciar-sesion,
+	.button-agregar-producto {
+		width: 10rem;
+	}
+}
+
+@media (max-width: 768px) {
+	header {
+		justify-content: space-around;
+	}
+	.logo img {
+		width: 120px;
+		height: 100px;
+	}
+	.logo p {
+		display: none;
+	}
+	.buttons {
+		display: none;
+	}
+	.dropdown {
+		margin-top: 0.5rem;
+		margin-left: 1.5rem;
+		display: block;
+	}
+	.dropdown-button {
+		background: var(--orange) !important;
+		border: 1px solid var(--light) !important;
+	}
+}
+
+@keyframes transition {
+	0% {
+		transform: scale(1);
+	}
+	25% {
+		transform: scale(1.1);
+	}
+	100% {
+		transform: scale(1);
+	}
+}

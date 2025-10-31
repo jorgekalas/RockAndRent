@@ -1,0 +1,7 @@
+.nuevo-producto {
+	display: flex;
+	flex-direction: column;
+	width: 100vw;
+	justify-content: center;
+	max-height: 100vh;
+}
